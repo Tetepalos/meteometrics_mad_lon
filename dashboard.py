@@ -7,6 +7,7 @@ from plotly.subplots import make_subplots
 from app import load_data
 
 
+
 MONTHS = [
     "Enero",
     "Febrero",
